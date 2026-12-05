@@ -45,7 +45,7 @@ collab-bridge          # launches the TUI dashboard
 ### Option B — clone and run
 
 ```bash
-git clone https://github.com/ramkr/collab-bridge
+git clone https://github.com/BeastAyyG/collab-bridge
 cd collab-bridge
 pip install -r requirements.txt
 python app.py
